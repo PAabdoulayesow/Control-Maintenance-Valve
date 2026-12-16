@@ -1,0 +1,57 @@
+{
+  "work_order": "WO-2026-0157",
+  "valve": {
+    "tag": "UT-TCV-110",
+    "type": "globe, single-seat, cage-guided",
+    "size_in": 1.5,
+    "asme_class": 300,
+    "body": "WCB carbon steel",
+    "trim": "equal %, 410 SS plug/seat",
+    "rated_cv": 25.0,
+    "actuator": "spring-diaphragm, air-to-open (fail-closed)",
+    "bench_set_bar": "0.2 - 1.0",
+    "positioner": "digital, 4-20 mA HART",
+    "packing": "graphite (steam)"
+  },
+  "sizing": {
+    "steam_kg_h": 600,
+    "P1_bar_a": 9.0,
+    "dP_bar": 4.0,
+    "Cv_required": 5.8,
+    "travel_at_duty_pct": 62.7
+  },
+  "diagnosis": {
+    "loop_amplitude_before_C": 1.442,
+    "loop_amplitude_after_C": 0.099,
+    "min_step_that_moves_stem_before_pct": 5.0,
+    "min_step_that_moves_stem_after_pct": 0.5
+  },
+  "calibration": {
+    "as_found": {
+      "max_error_pct": 3.9,
+      "max_hysteresis_pct": 6.1,
+      "verdict": "FAIL"
+    },
+    "as_left": {
+      "max_error_pct": 0.4,
+      "max_hysteresis_pct": 0.5,
+      "verdict": "PASS"
+    }
+  },
+  "seat_leak_class_IV": {
+    "test_dp_psi": 50,
+    "allowable_gpm": 0.0177,
+    "allowable_ml_min": 66.9,
+    "as_found_ml_min": 410.0,
+    "as_found": "FAIL",
+    "as_left_ml_min": 18.0,
+    "as_left": "PASS"
+  },
+  "shell_test": {
+    "test_bar": 77.0,
+    "hold_s": 15,
+    "start_bar": 77.0,
+    "end_bar": 77.0,
+    "result": "PASS"
+  }
+}

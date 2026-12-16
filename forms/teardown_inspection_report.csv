@@ -1,0 +1,11 @@
+part,inspection,as_found,action,as_left
+Body / bonnet,Erosion / cracks / gasket faces,light erosion near seat ring,clean faces,OK
+Plug,Seating surface / guiding,wire-drawing at seat contact,replace trim (plug + seat ring),new
+Seat ring,Seating surface,wire-drawing,replace,new
+Cage,Wear / galling,polished guide marks,reuse,OK
+Stem,Straightness (TIR) / surface,0.03 mm TIR; scored at packing zone,replace stem (scoring),new
+Packing,Condition / type,hardened graphite over-tightened,replace set,new graphite set
+Gaskets,Bonnet / seat ring,flattened,replace,new
+Actuator diaphragm,Leak test at 1.0 bar,no leak,reuse,OK
+Actuator spring,Bench set check,0.25-1.05 bar,adjust,0.20-1.00 bar
+Positioner,Feedback linkage / air leaks,loose feedback arm,tighten + recalibrate,OK

@@ -1,0 +1,8 @@
+step,point,energy,device,verified,by
+1,Upstream block valve HV-111 (steam),Steam 9 bar / 175 C,Chain + lock + tag,closed,
+2,Downstream block valve HV-112,Condensate / pressure,Lock + tag,closed,
+3,Bypass globe valve HV-113,Steam,Lock + tag,closed,
+4,Bleed / drain valve between blocks (double block and bleed),Pressure,Open + tag,0 bar on gauge PI-110,
+5,Instrument air to positioner,Pneumatic 5.5 bar,Isolate + bleed + tag,actuator spring at fail position,
+6,4-20 mA signal / positioner power,Electrical 24 VDC,Inform control room; loop in manual,OP frozen,
+7,Cool-down,Thermal,Wait,valve body < 50 C,

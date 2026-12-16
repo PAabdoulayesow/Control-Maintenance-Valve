@@ -1,0 +1,6 @@
+test,standard,medium,pressure,hold,allowable,result
+Shell (body) hydrostatic,API 598 / ASME B16.34,water,77 bar (1.5 x class 300 rating),15 s (NPS 1.5),no visible leakage,PASS
+Seat leakage,ANSI/FCI 70-2 Class IV,water,50 psi (3.4 bar) dP,until stable,66.9 ml/min,18 ml/min PASS
+Stroke test,site,air,0-100-0 %,full stroke,smooth no stick; time noted,PASS
+Bench set,OEM,air,0.20-1.00 bar,-,per nameplate,PASS
+5-point calibration,site,4-20 mA,0-25-50-75-100 %,up and down,+/-1 % error; 1 % hysteresis,0.4 % / 0.5 % PASS

@@ -1,0 +1,8 @@
+asset,task,frequency,type,acceptance
+UT-TCV-110,Review loop trend PV/OP for cycling (control room),weekly,PdM,no limit cycle; OP steady
+UT-TCV-110,Visual: packing leak / stem / actuator / tubing leaks,monthly,PM,no leak
+UT-TCV-110,Positioner diagnostics (travel deviation / friction) via HART,quarterly,PdM,friction trend stable
+UT-TCV-110,Stroke test + 5-point calibration check,yearly (shutdown),PM,+/-1 %
+UT-TCV-110,Instrument air filter regulator: drain / filter,quarterly,PM,dry clean air
+Manual block valves,Exercise (partial stroke) and grease stem,6 months,PM,operates freely
+PSV-110,Set pressure test / recertification by certified shop,per jurisdiction schedule,PM,certificate on file
